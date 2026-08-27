@@ -1,0 +1,21 @@
+#BlueJ class context
+#Thu Aug 27 03:11:58 CST 2026
+comment0.target=Rover
+comment1.params=nombrePropioP potenciaP
+comment1.target=Rover(java.lang.String, double)
+comment10.target=boolean validarRecargaDisponible()
+comment11.target=boolean detectarFuga()
+comment12.params=tipo estado
+comment12.target=void registrarMandato(java.lang.String, java.lang.String)
+comment13.target=java.lang.String obtenerFechaHoraActual()
+comment2.params=nombrePropioP
+comment2.target=Rover(java.lang.String)
+comment3.target=void moverIzquierda()
+comment4.target=void moverDerecha()
+comment5.target=void moverArriba()
+comment6.target=void moverAbajo()
+comment7.target=java.lang.String consultarEstado()
+comment8.params=potenciaP
+comment8.target=void recargarPotencia(double)
+comment9.target=boolean validarPotenciaMovimiento()
+numComments=14
